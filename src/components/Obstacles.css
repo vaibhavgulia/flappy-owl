@@ -1,0 +1,42 @@
+
+.obstacle-pair {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 75px;
+  z-index: 1;
+}
+
+.obstacle {
+  position: absolute;
+  left: 0;
+  width: 75px;
+
+  background: linear-gradient(
+    90deg,
+    #180b2c,
+    #42146b,
+    #180b2c
+  );
+
+  border: 2px solid #a64dff;
+
+  box-shadow:
+    0 0 10px #8b2cff,
+    0 0 22px #7925c9,
+    inset 0 0 12px #8b2cff;
+}
+
+.obstacle-top {
+  top: 0;
+  height: var(--top-height);
+  border-radius: 0 0 8px 8px;
+  border-top: none;
+}
+
+.obstacle-bottom {
+  top: calc(var(--top-height) + var(--gap));
+  bottom: 0;
+  border-radius: 8px 8px 0 0;
+  border-bottom: none;
+}
